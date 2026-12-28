@@ -11,7 +11,7 @@ A Next.js web application for managing FHIR (Fast Healthcare Interoperability Re
 
 ## Prerequisites
 
-- Node.js 18+ and npm
+- Node.js 20.19+ and npm (Next 16 needs 20.9+; the MongoDB driver 7 pulled in through demo-sherpa needs 20.19+)
 - Backend API server running (see `../backend/`)
 
 ## Quick Start
