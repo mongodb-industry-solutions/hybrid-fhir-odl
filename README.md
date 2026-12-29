@@ -379,7 +379,7 @@ After following the healthcare quick start guide, you should have:
 ## 🛠️ Healthcare Prerequisites
 
 - Python 3.11+ (for healthcare backend development)
-- Node.js 20+ (for clinical frontend applications) 
+- Node.js 20.19+ (for clinical frontend applications; Next 16 needs 20.9+ and the MongoDB driver 7 needs 20.19+)
 - MongoDB Atlas account (for HIPAA-compliant clinical data storage) or local MongoDB for development
 
 ## 🤝 Contributing to Innovation
